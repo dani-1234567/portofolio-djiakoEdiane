@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - DTED Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="#" class="logo">DTED<span>Developer</span></a>
+
+        <i id="menu" class="bx bx-menu"></i>
+
+        <nav class="nav">
+            <a href="#home" class="active">Home</a>
+            <a href="#propos">A propos</a>
+            <a href="#service">Services</a>
+            <a href="#portofolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="contenu">
+            <h3>Salut je suis</h3>
+            <h1>DJIAKO TCHAMAKO Ediane Danila</h1>
+            <h3>et je suis <span class="multiple"></span></h3>
+
+            <p>
+                Je suis une jeune diplômée en BTS Génie Logiciel passionnée par la résolution
+                de problèmes, le développement web & mobile, la gestion des bases de donnee et de l'informatique de gestion.
+            </p>
+
+            <div class="reseaux">
+                <a href="#"><i class="bx bxl-whatsapp"></i></a>
+                <a href="#"><i class="bx bxl-facebook"></i></a>
+                <a href="#"><i class="bx bxl-linkedin"></i></a>
+            </div>
+            <h2>les differents langages utilises: JAVA SE (Moyen), SQL (Moyen), HTML (Bien),CSS (Moyen), javascript (Moyen)</h2>
+        </div>
+
+        <div class="image">
+            <img src="./imgae/_MG_0066.JPG" alt="">
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="propos" class="propos">
+        <div class="propos-image">
+            <img src="./imgae/_MG_0066.JPG" alt="">
+        </div>
+
+        <div class="propos-content">
+            <h2 class="section-titre">A <span>Propos</span></h2>
+            <h3>Développeur web et mobile</h3>
+            <p>
+                Je suis diplômée en BTS génie logiciel et passionnée par la technologie
+                et le développement des solutions numériques j'ai eu la chance d'entrer en plein pied dans le monde professionnel ou j'ai acquerir une multitude de connaissance tant sur le developpement que dans le secteur de la bureatique.
+            </p>
+
+            <a href="cv/CV_2024-11-14_DJIAKO TCHAMAKO_Ediane Danila.pdf" class="btn">Télécharger mon CV</a>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="service" class="service">
+        <h2 class="section-titre">Mes <span>Services</span></h2>
+
+        <div class="service-content">
+            <div class="service-box">
+                <i class="bx bx-code-alt"></i>
+                <h3>Développement Web</h3>
+                <p>Création de sites web modernes, responsives et performants.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="bx bx-mobile-alt"></i>
+                <h3>Développement Mobile</h3>
+                <p>Applications mobiles Android rapides, fluides et intuitives.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="bx bx-notepad"></i>
+                <h3>Secrétariat Bureautique</h3>
+                <p>Gestion documentaire, saisie et numérisation professionnelle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portofolio" class="portofolio">
+        <h2 class="section-titre">Mes <span>Projets</span></h2>
+
+        <div class="portofolio-content">
+
+            <div class="portfolio-box">
+                <img src="./imgae/téléchargement.jpg" alt="">
+                <div class="portofolio-layer">
+                    <h4>Gestion Clientèle - NOVATEC</h4>
+                    <p>Application permettant de gérer les clients efficacement avec une base de donnee.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="./imgae/personnel-du-service-de-livraison-transferant-un-colis-du-camion.jpg" alt="">
+                <div class="portofolio-layer">
+                    <h4>Gestion des Livraisons-NOVATEC</h4>
+                    <p>Système de gestion des processus de livraison avec une base de donnee.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="./imgae/vue-de-la-calculatrice-retro-en-tons-de-coquille-d-ouvres.jpg" alt="">
+                <div class="portofolio-layer">
+                    <h4>Calculatrice</h4>
+                    <p>Application simple de calcul.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2 class="section-titre">Me <span>Contacter</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Nom">
+                <input type="email" placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <input type="tel" placeholder="Téléphone">
+                <input type="text" placeholder="Sujet">
+            </div>
+
+            <textarea placeholder="Message"></textarea>
+            <input type="submit" value="Envoyer" class="btn">
+        </form>
+    </section>
+    <div class="download-container">
+        <h1>Mon CV</h1>
+        <p>Cliquez sur le bouton ci-dessous pour télécharger mon CV en PDF.</p>
+
+        <a href="cv/CV_2024-11-14_DJIAKO TCHAMAKO_Ediane Danila.pdf" download class="btn">
+            Télécharger le CV
+        </a>
+
+        <a href="index.html" class="btn btn-back">
+            Retour au portfolio
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 - Informaticienne - Tous droits réservés</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
